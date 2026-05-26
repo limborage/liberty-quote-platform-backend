@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="LibertyQuotePlatform.Api/LibertyQuotePlatform.Api.csproj" />
+  <Project Path="LibertyQuotePlatform.Domain/LibertyQuotePlatform.Domain.csproj" />
+  <Project Path="LibertyQuotePlatform.Infrastructure/LibertyQuotePlatform.Infrastructure.csproj" />
+</Solution>
